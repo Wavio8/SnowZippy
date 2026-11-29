@@ -1,0 +1,16 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/ProjectSettings/
+/Builds/
+/.vscode/
+.env
+.env.*
+*.user
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
